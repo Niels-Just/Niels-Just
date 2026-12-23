@@ -1,80 +1,67 @@
-```diff
-+  ███╗   ██╗██╗███████╗██╗     ███████╗      ██╗██╗   ██╗███████╗████████╗
-+  ████╗  ██║██║██╔════╝██║     ██╔════╝      ██║██║   ██║██╔════╝╚══██╔══╝
-+  ██╔██╗ ██║██║█████╗  ██║     ███████╗█████╗██║██║   ██║███████╗   ██║
-+  ██║╚██╗██║██║██╔══╝  ██║     ╚════██║╚════╝██║██║   ██║╚════██║   ██║
-+  ██║ ╚████║██║███████╗███████╗███████║      ██║╚██████╔╝███████║   ██║
-+  ╚═╝  ╚═══╝╚═╝╚══════╝╚══════╝╚══════╝      ╚═╝ ╚═════╝ ╚══════╝   ╚═╝
-```
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="images/banner-light.gif">
+  <img src="images/banner-dark.gif" width="100%" alt="Niels-Just, Software Engineering student at SDU">
+</picture>
 
-```
-Software Engineering Student at SDU
-5th Semester 
-```
+I am in my fifth semester at the University of Southern Denmark (SDU) and focus on AI, automation and data. I am currently developing Gravesyn, a system that documents utility trenches and assesses road repairs against
+the Danish standards.
 
----
+### Selected work
 
-```diff
-+  ╔═══════════════════════════════════════════════════════════╗
-+  ║  $ cat tech_stack.txt                                     ║
-+  ╚═══════════════════════════════════════════════════════════╝
-```
+| Project | Description | Built with |
+|:--|:--|:--|
+| [**Gravesyn**](https://github.com/Niels-Just/gravesyn) | Documentation and automatic assessment of road repairs. In field testing. | React, FastAPI, PostgreSQL, PyTorch |
+| [**Three Data**](https://github.com/Niels-Just/ccc-final-project) | Three-tier web application on Google Cloud. Group project, SDU. | Terraform, Cloud Run, GitHub Actions |
+| [**Is Odense falling behind?**](https://niels-just.github.io/dv-group8-dashboard/) | Interactive dashboard on income, students and housing. Group project, SDU. | Data visualisation, HTML |
+| [**Ghost Crew**](https://github.com/Niels-Just/ghost-crew) | Lightweight macOS activity monitor and terminal companion. | Rust, Core Animation |
 
-```diff
-+ ┌──────────────────────────────────────────────────────────┐
-+ │  COMFORTABLE                                             │
-+ └──────────────────────────────────────────────────────────┘
-```
+### Tools
 
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+**Languages**
 
-### `▓▓▓▓▓▓▓▓░░  Basic usage`
+<table>
+<tr>
+<td align="center" width="105"><img src="images/tools/python.svg" width="40" height="40" alt=""><br><sub>Python</sub></td>
+<td align="center" width="105"><img src="images/tools/typescript.svg" width="40" height="40" alt=""><br><sub>TypeScript</sub></td>
+<td align="center" width="105"><img src="images/tools/csharp.svg" width="40" height="40" alt=""><br><sub>C#</sub></td>
+<td align="center" width="105"><img src="images/tools/sql.svg" width="40" height="40" alt=""><br><sub>SQL</sub></td>
+<td align="center" width="105"><img src="images/tools/rust.svg" width="40" height="40" alt=""><br><sub>Rust</sub></td>
+</tr>
+</table>
 
-```diff
-+ ┌──────────────────────────────────────────────────────────┐
-+ │  CURRENTLY LEARNING                                      │
-+ └──────────────────────────────────────────────────────────┘
-```
+**Frameworks and data**
 
-![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+<table>
+<tr>
+<td align="center" width="105"><img src="images/tools/react.svg" width="40" height="40" alt=""><br><sub>React</sub></td>
+<td align="center" width="105"><img src="images/tools/fastapi.svg" width="40" height="40" alt=""><br><sub>FastAPI</sub></td>
+<td align="center" width="105"><img src="images/tools/postgresql.svg" width="40" height="40" alt=""><br><sub>PostgreSQL</sub></td>
+<td align="center" width="105"><img src="images/tools/pytorch.svg" width="40" height="40" alt=""><br><sub>PyTorch</sub></td>
+</tr>
+</table>
 
+**Cloud and delivery**
 
-### `▓▓░░░░░░░░  New`
+<table>
+<tr>
+<td align="center" width="105"><img src="images/tools/docker.svg" width="40" height="40" alt=""><br><sub>Docker</sub></td>
+<td align="center" width="105"><img src="images/tools/terraform.svg" width="40" height="40" alt=""><br><sub>Terraform</sub></td>
+<td align="center" width="105"><img src="images/tools/googlecloud.svg" width="40" height="40" alt=""><br><sub>Google Cloud</sub></td>
+<td align="center" width="105"><img src="images/tools/githubactions.svg" width="40" height="40" alt=""><br><sub>GitHub Actions</sub></td>
+<td align="center" width="105"><img src="images/tools/git.svg" width="40" height="40" alt=""><br><sub>Git</sub></td>
+</tr>
+</table>
 
----
+**Currently learning**
 
-```diff
-+  ╔═══════════════════════════════════════════════════════════╗
-+  ║  $ git stats --show-all                                   ║
-+  ╚═══════════════════════════════════════════════════════════╝
-```
+<table>
+<tr>
+<td align="center" width="105"><img src="images/tools/kubernetes.svg" width="40" height="40" alt=""><br><sub>Kubernetes</sub></td>
+<td align="center" width="105"><img src="images/tools/r.svg" width="40" height="40" alt=""><br><sub>R</sub></td>
+<td align="center" width="105"><img src="images/tools/php.svg" width="40" height="40" alt=""><br><sub>PHP</sub></td>
+</tr>
+</table>
 
-<div align="center">
-  
-![GitHub Stats](https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=Niels-Just&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9)
+### Contact
 
-![Top Languages](https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=Niels-Just&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9)
-
-</div>
-
----
-
-<div align="center">
-
-```diff
-+ ┌─────────────────────────────────────────────────────┐
-+ │  Thanks for visiting my profile!                    │
-+ └─────────────────────────────────────────────────────┘
-```
-
-![Visitor Count](https://komarev.com/ghpvc/?username=Niels-Just&color=green&style=flat-square)
-
-</div>
-
+I am open to new opportunities. Please use the email address on this profile.
